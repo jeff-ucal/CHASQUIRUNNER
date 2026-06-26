@@ -1,0 +1,5 @@
+pygame-ce>=2.5.0
+
+# Opcional — sólo necesario si quieres reproducir el trailer de intro.
+# Si no instalas opencv, el juego salta el trailer automáticamente.
+opencv-python>=4.8.0
